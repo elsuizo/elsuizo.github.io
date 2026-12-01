@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AUTHOR } from '../site'
+import CityScape from './CityScape'
 
 const ROLES = ['robótica', 'Rust', 'ROS', 'sistemas embebidos', 'matemática aplicada']
 
@@ -32,7 +33,9 @@ export default function Hero() {
 
   return (
     <section className="hero" id="top">
-      <div className="hero__sun" aria-hidden="true" />
+      <div className="hero__city" aria-hidden="true">
+        <CityScape />
+      </div>
       <div className="hero__grid" aria-hidden="true" />
 
       <div className="hero__content">
