@@ -14,7 +14,7 @@ function rng(seed: number) {
 
 const W = 1600
 const H = 640
-const WINDOW_COLORS = ['#05d9e8', '#05d9e8', '#ff2a6d', '#f9f002', '#b88cff']
+const WINDOW_COLORS = ['#05d9e8', '#05d9e8', '#ff2a6d', '#ff8a00', '#b88cff']
 
 interface Layer {
   seed: number
@@ -187,7 +187,7 @@ function buildLayer(layer: Layer, index: number) {
             height={sh}
             rx={2}
             fill="none"
-            stroke={r() < 0.5 ? '#ff2a6d' : '#f9f002'}
+            stroke={r() < 0.5 ? '#ff2a6d' : '#ff8a00'}
             strokeWidth={2}
             className="city__neon city__flicker-slow"
           />,
@@ -259,8 +259,8 @@ function CityScape() {
           <rect x="12" y="1" width="34" height="1" fill="#ff2a6d" opacity="0.35" />
         </g>
         <g className="city__car city__car--3">
-          <rect width="10" height="2" rx="1" fill="#f9f002" />
-          <rect x="-28" y="0.5" width="28" height="1" fill="#f9f002" opacity="0.3" />
+          <rect width="10" height="2" rx="1" fill="#ff8a00" />
+          <rect x="-28" y="0.5" width="28" height="1" fill="#ff8a00" opacity="0.3" />
         </g>
       </g>
     </svg>

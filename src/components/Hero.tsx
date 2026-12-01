@@ -40,7 +40,7 @@ export default function Hero() {
 
       <div className="hero__content">
         <p className="hero__kicker">
-          <span className="tag tag--yellow">SYS://</span> conexión establecida — sector 404, Night City
+          <span className="tag tag--orange">SYS://</span> conexión establecida — sector 404, Night City
         </p>
 
         <h1 className="glitch" data-text="ELSUIZO">ELSUIZO</h1>

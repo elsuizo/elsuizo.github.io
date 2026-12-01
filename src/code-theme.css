@@ -3,7 +3,7 @@
 .hljs-comment, .hljs-quote { color: #6c6789; font-style: italic; }
 .hljs-keyword, .hljs-selector-tag, .hljs-meta .hljs-keyword { color: #ff2a6d; }
 .hljs-built_in, .hljs-type, .hljs-class .hljs-title, .hljs-title.class_ { color: #05d9e8; }
-.hljs-string, .hljs-char, .hljs-regexp, .hljs-addition { color: #f9f002; }
+.hljs-string, .hljs-char, .hljs-regexp, .hljs-addition { color: #ff8a00; }
 .hljs-number, .hljs-literal, .hljs-symbol { color: #b88cff; }
 .hljs-title, .hljs-title.function_, .hljs-section { color: #5cffb1; }
 .hljs-attr, .hljs-attribute, .hljs-variable, .hljs-template-variable, .hljs-params { color: #ffb86b; }

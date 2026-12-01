@@ -7,7 +7,7 @@
   --dim: #7b7596;
   --pink: #ff2a6d;
   --cyan: #05d9e8;
-  --yellow: #f9f002;
+  --orange: #ff8a00;
   --violet: #7b2cff;
   --font-display: 'Chakra Petch', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
@@ -50,7 +50,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--yellow);
+  outline: 2px solid var(--orange);
   outline-offset: 3px;
 }
 
@@ -316,7 +316,7 @@ main {
 }
 
 .caret {
-  color: var(--yellow);
+  color: var(--orange);
   animation: blink 1s steps(1) infinite;
 }
 
@@ -398,9 +398,9 @@ main {
 .btn:active { transform: translate(1px, 1px); }
 
 .btn--primary {
-  background: var(--yellow);
+  background: var(--orange);
   color: var(--bg);
-  box-shadow: 0 0 24px rgba(249, 240, 2, 0.35);
+  box-shadow: 0 0 24px rgba(255, 138, 0, 0.35);
 }
 
 .btn--ghost {
@@ -419,7 +419,7 @@ main {
   border: 1px solid currentColor;
 }
 
-.tag--yellow { color: var(--yellow); }
+.tag--orange { color: var(--orange); }
 .tag--pink { color: var(--pink); }
 .tag--cyan { color: var(--cyan); }
 
@@ -534,7 +534,7 @@ main {
   color: var(--dim);
 }
 
-.log__link:hover .log__id { color: var(--yellow); }
+.log__link:hover .log__id { color: var(--orange); }
 
 .log__date {
   font-size: 12px;
@@ -599,7 +599,7 @@ main {
   background: var(--pink);
 }
 
-.term__lights i:nth-child(2) { background: var(--yellow); }
+.term__lights i:nth-child(2) { background: var(--orange); }
 .term__lights i:nth-child(3) { background: var(--cyan); }
 
 .term__screen {
@@ -617,7 +617,7 @@ main {
 .term__line--out { color: var(--text); }
 .term__line--in { color: #fff; }
 
-.term__ps1 { color: var(--yellow); }
+.term__ps1 { color: var(--orange); }
 
 .term__form {
   display: flex;
@@ -716,7 +716,7 @@ main {
   font-size: 13px;
 }
 .post__nav a { color: var(--cyan); }
-.post__nav a:hover { color: var(--yellow); }
+.post__nav a:hover { color: var(--orange); }
 
 .notfound { text-align: center; display: grid; gap: 24px; justify-items: center; }
 
@@ -750,7 +750,7 @@ main {
   text-decoration-color: rgba(5, 217, 232, 0.4);
   text-underline-offset: 3px;
 }
-.prose a:hover { color: var(--yellow); text-decoration-color: var(--yellow); }
+.prose a:hover { color: var(--orange); text-decoration-color: var(--orange); }
 
 .prose strong { color: #fff; }
 .prose li { margin: 0.3em 0; }
@@ -768,9 +768,9 @@ main {
 .prose :not(pre) > code {
   padding: 1px 6px;
   font-size: 0.88em;
-  color: var(--yellow);
-  background: rgba(249, 240, 2, 0.07);
-  border: 1px solid rgba(249, 240, 2, 0.18);
+  color: var(--orange);
+  background: rgba(255, 138, 0, 0.07);
+  border: 1px solid rgba(255, 138, 0, 0.18);
 }
 
 .prose pre {
