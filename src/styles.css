@@ -192,6 +192,22 @@ main {
 
 .city__layer--0 { opacity: 0.85; }
 
+/* batiseñal: el reflector barre el cielo de un lado a otro */
+.signal__sweep {
+  transform-box: view-box;
+  animation: signal-sweep 11s ease-in-out infinite alternate;
+}
+
+@keyframes signal-sweep {
+  from { transform: rotate(-12deg); }
+  to { transform: rotate(8deg); }
+}
+
+@keyframes signal-sweep-narrow {
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(8deg); }
+}
+
 /* batiseñal: la luz "respira" y de vez en cuando titila */
 .signal__spot { animation: signal-pulse 6s ease-in-out infinite; }
 .signal__beam { animation: signal-beam 6s ease-in-out infinite; }
@@ -644,6 +660,8 @@ main {
   .hero__city::after { background: linear-gradient(180deg, var(--bg) 0%, transparent 12%, transparent 60%, rgba(7, 6, 11, 0.6) 100%); }
   /* deja lugar arriba para que la batiseñal no quede detrás del texto */
   .hero { align-items: start; padding-top: 250px; }
+  /* barrido más corto: si no, la luz baja hasta el texto */
+  .signal__sweep { animation-name: signal-sweep-narrow; }
   .hud__stats { display: none; }
   .hud__nav { gap: 12px; font-size: 12px; }
   .hud__brand .hud__dim { display: none; }
