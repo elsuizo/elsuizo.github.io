@@ -26,6 +26,8 @@ tenemos de antemano las posiciones de los obstaculos que estan en el mapa donde
 transita el robot, entonces vamos a generar un nodo que monitorea cual es el
 obstaculo mas cercano.
 
+{{ robot() }}
+
 ## Solucion del problema en Cpp
 
 Para que podamos comparar las implementaciones, voy a poner aca la implementacion

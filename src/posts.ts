@@ -66,6 +66,8 @@ function expandShortcodes(md: string): string {
       (_, id, start) => youtube(id, start),
     )
     .replace(/\{\{\s*gif\(url="([^"]+)"\)\s*\}\}/g, (_, url) => `![](${url})`)
+    // {{ robot() }}: animacion del robot detectando obstaculos (ver PostPage)
+    .replace(/\{\{\s*robot\(\)\s*\}\}/g, '<div data-robot="true"></div>')
 }
 
 export const posts: Post[] = Object.entries(sources)

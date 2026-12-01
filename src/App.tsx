@@ -17,7 +17,7 @@ export default function App() {
           Martin Noblia
         </Link>
         <nav>
-          <Link to="/#escritos">Escritos</Link>
+          <Link to="/#posts">Posts</Link>
           <a href="https://github.com/elsuizo">GitHub</a>
         </nav>
       </header>

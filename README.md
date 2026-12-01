@@ -33,6 +33,8 @@ https://www.youtube.com/watch?v=2Cmdu6mkxD0
 (tambien sirve `{{ youtube(id="2Cmdu6mkxD0") }}` y `https://youtu.be/ID?t=42`)
 
 Imagenes al lado del post: ![](./foto.png)
+
+Animacion del robot detectando obstaculos: {{ robot() }}
 ```
 
 Para agregar proyectos a la home, editar la lista `projects` en `src/pages/Home.tsx`.

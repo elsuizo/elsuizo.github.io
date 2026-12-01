@@ -7,6 +7,7 @@ import rehypeHighlight from 'rehype-highlight'
 import remarkMath from 'remark-math'
 import rehypeKatex from 'rehype-katex'
 import 'katex/dist/katex.min.css'
+import RobotField from '../components/RobotField'
 import { findPost, formatDate, posts, resolveAsset } from '../posts'
 
 export default function PostPage() {
@@ -56,6 +57,18 @@ export default function PostPage() {
           components={{
             // El titulo ya esta en el encabezado; un h1 dentro del cuerpo baja a h2
             h1: ({ node: _n, ...props }) => <h2 {...props} />,
+            div: ({ node, ...props }) =>
+              node?.properties?.dataRobot ? (
+                <figure className="robot-figure">
+                  <RobotField />
+                  <figcaption>
+                    El robot conoce su posición por <code>/odom</code> y el nodo marca el obstáculo más cercano
+                    cuando entra en su radio.
+                  </figcaption>
+                </figure>
+              ) : (
+                <div {...props} />
+              ),
             img: ({ node: _n, src = '', alt = '', ...props }) => (
               <img {...props} src={resolveAsset(post, String(src))} alt={alt} loading="lazy" />
             ),
@@ -79,7 +92,7 @@ export default function PostPage() {
         </aside>
       )}
       <p className="back">
-        <Link to="/">Volver a todos los escritos</Link>
+        <Link to="/">Volver a todos los posts</Link>
       </p>
     </article>
   )

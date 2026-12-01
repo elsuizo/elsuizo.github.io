@@ -9,12 +9,12 @@ export default function TagPage() {
 
   return (
     <section className="page">
-      <h1 className="page-title">Escritos sobre {name}</h1>
+      <h1 className="page-title">Posts sobre {name}</h1>
       {tagged.length ? (
         <PostList posts={tagged} />
       ) : (
         <p>
-          No hay escritos con la etiqueta “{tag}”. <Link to="/">Ver todos los escritos</Link>.
+          No hay posts con la etiqueta “{tag}”. <Link to="/">Ver todos los posts</Link>.
         </p>
       )}
     </section>

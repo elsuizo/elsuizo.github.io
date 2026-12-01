@@ -1,6 +1,5 @@
 import { useEffect } from 'react'
-import { Link, useLocation } from 'react-router-dom'
-import RobotField from '../components/RobotField'
+import { useLocation } from 'react-router-dom'
 import PostList from '../components/PostList'
 import { posts } from '../posts'
 
@@ -25,23 +24,16 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <h1 className="glitch" data-text="Rust para robots, contado en castellano.">
-          Rust para robots, contado en castellano.
+        <h1 className="glitch" data-text="Soy Martin Noblia, Ingeniero en Control e ingeniero en Software.">
+          Soy Martin Noblia, Ingeniero en Control e ingeniero en Software.
         </h1>
         <p className="lede">
-          Soy Martin Noblia, elsuizo en internet. Acá junto tutoriales, snippets y experimentos con Rust y ROS.
+          En esta página vas a encontrar varios de mis trabajos realizados junto con información que considero valiosa.
         </p>
-        <figure>
-          <RobotField />
-          <figcaption>
-            El robot marca cada obstáculo que entra en su radio, como en el{' '}
-            <Link to="/ros-rust-monitor-obstaculos/">monitor de obstáculos con ROS y Rust</Link>.
-          </figcaption>
-        </figure>
       </section>
 
-      <section id="escritos" className="section">
-        <h2>Escritos</h2>
+      <section id="posts" className="section">
+        <h2>Posts</h2>
         <PostList posts={main} />
       </section>
 

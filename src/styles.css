@@ -125,10 +125,10 @@ main,
 .hero h1 {
   font-family: var(--display);
   font-weight: 700;
-  font-size: clamp(2.5rem, 7vw, 5rem);
-  line-height: 0.98;
+  font-size: clamp(2.25rem, 5.5vw, 4rem);
+  line-height: 1.02;
   letter-spacing: -0.02em;
-  max-width: 14ch;
+  max-width: 20ch;
   margin: 0;
   text-shadow:
     0 0 24px rgb(255 46 136 / 0.35),
@@ -138,7 +138,7 @@ main,
   max-width: 34rem;
   font-size: 1.1875rem;
   color: var(--muted);
-  margin: 1.5rem 0 2.5rem;
+  margin: 1.5rem 0 0;
 }
 
 /* Un solo glitch al cargar la pagina */
@@ -178,14 +178,14 @@ main,
   100% { opacity: 0; }
 }
 
-.hero figure {
-  margin: 0;
+/* Animacion del robot dentro de un post: un poco mas ancha que el texto */
+.robot-figure {
+  margin: 2rem -1.25rem;
 }
-.hero figcaption {
+.robot-figure figcaption {
   font-size: 0.9375rem;
   color: var(--muted);
-  margin-top: 0.85rem;
-  max-width: var(--measure);
+  margin: 0.85rem 1.25rem 0;
 }
 
 /* Radar */
