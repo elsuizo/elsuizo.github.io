@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://elsuizo.github.io/sitemap.xml
