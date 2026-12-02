@@ -1,14 +1,73 @@
-/* Tema de resaltado (highlight.js) en paleta neón */
-.hljs { color: #d9d4f0; }
-.hljs-comment, .hljs-quote { color: #6c6789; font-style: italic; }
-.hljs-keyword, .hljs-selector-tag, .hljs-meta .hljs-keyword { color: #ff2a6d; }
-.hljs-built_in, .hljs-type, .hljs-class .hljs-title, .hljs-title.class_ { color: #05d9e8; }
-.hljs-string, .hljs-char, .hljs-regexp, .hljs-addition { color: #ff8a00; }
-.hljs-number, .hljs-literal, .hljs-symbol { color: #b88cff; }
-.hljs-title, .hljs-title.function_, .hljs-section { color: #5cffb1; }
-.hljs-attr, .hljs-attribute, .hljs-variable, .hljs-template-variable, .hljs-params { color: #ffb86b; }
-.hljs-meta, .hljs-doctag { color: #ff7edb; }
-.hljs-macro, .hljs-punctuation { color: #9a94b8; }
-.hljs-deletion { color: #ff2a6d; }
+/*
+ * Resaltado de código con los colores de low_entropy, el colorscheme de Neovim
+ * de elsuizo: github.com/elsuizo/Dots_files (Vim/nvim/colors/low_entropy.lua).
+ * Las clases `le-*` las agrega src/lowEntropy.ts.
+ */
+.prose pre { background: #121212; }
+
+/* Normal, Identifier, Statement, Keyword, Operator, Delimiter: blanco */
+.hljs,
+.hljs-keyword,
+.hljs-variable,
+.hljs-params,
+.hljs-punctuation,
+.hljs-operator,
+.hljs-attr,
+.hljs-attribute,
+.hljs-selector-tag { color: #ffffff; }
+
+/* Function: blanco en negrita (definiciones y llamadas) */
+.hljs-title,
+.hljs-title.function_,
+.hljs-section { color: #ffffff; font-weight: 700; }
+
+/* Comment */
+.hljs-comment,
+.hljs-quote { color: #707070; }
+
+/* String: azul en itálica · Character */
+.hljs-string,
+.hljs-regexp,
+.hljs-addition { color: #5688af; font-style: italic; }
+.hljs-char { color: #57aadd; }
+
+/* Number, Float, Boolean */
+.hljs-number,
+.hljs-literal { color: #d02b61; }
+
+/* rustType / cType: cian en negrita */
+.hljs-type,
+.hljs-title.class_,
+.hljs-class .hljs-title,
+.le-type { color: #9aedfe; font-weight: 700; }
+
+/* Macro */
+.hljs-built_in.le-macro,
+.hljs-keyword.le-macro { color: #ff9f43; font-weight: 400; }
+
+/* Constant: naranja en itálica (Some, None, Ok, Err) */
+.hljs-literal.le-constant,
+.hljs-title.le-constant { color: #ff9f43; font-style: italic; font-weight: 400; }
+
+/* PreProc: atributos #[derive(...)] */
+.hljs-meta,
+.hljs-meta .hljs-string { color: #57aadd; font-style: normal; }
+
+/* Special, SpecialChar: lifetimes y escapes en rojo negrita */
+.hljs-symbol,
+.hljs-char.escape_,
+.hljs-subst,
+.hljs-deletion { color: #d02b61; font-weight: 700; }
+
+/* Reglas específicas de Rust */
+.hljs-keyword.le-mut,
+.le-question,
+.hljs-built_in.le-panic { color: #d02b61; font-weight: 700; } /* rustMutable, rustQuestionMark, rustPanic */
+.hljs-keyword.le-self { color: #5688af; font-weight: 700; } /* rustSelf */
+.hljs-built_in.le-assert { color: #99cc99; font-weight: 700; } /* rustAssert */
+
+/* TODO */
+.hljs-doctag { color: #68ff00; background: #404040; font-weight: 700; }
+
 .hljs-emphasis { font-style: italic; }
 .hljs-strong { font-weight: 700; }

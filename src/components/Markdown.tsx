@@ -7,6 +7,7 @@ import type { Element, ElementContent } from 'hast'
 import 'katex/dist/katex.min.css'
 import { resolveAsset, type Post } from '../posts'
 import { toEmbed, type Embed } from '../embed'
+import rehypeLowEntropy from '../lowEntropy'
 
 function textOf(node: ElementContent): string {
   if (node.type === 'text') return node.value
@@ -71,7 +72,7 @@ export default function Markdown({ post }: { post: Post }) {
     <div className="prose">
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkMath]}
-        rehypePlugins={[rehypeKatex, [rehypeHighlight, { detect: false }]]}
+        rehypePlugins={[rehypeKatex, [rehypeHighlight, { detect: false }], rehypeLowEntropy]}
         components={components}
       >
         {post.body}
