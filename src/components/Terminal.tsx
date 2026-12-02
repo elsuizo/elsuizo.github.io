@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
 import { useNavigate, type NavigateFunction } from 'react-router-dom'
 import { allTags, posts, postPath } from '../posts'
-import { AUTHOR, GITHUB } from '../site'
+import { AUTHOR, GITHUB, LINKEDIN } from '../site'
 
 type Line = { t: 'sys' | 'ok' | 'err' | 'out' | 'in'; v: string }
 
@@ -24,6 +24,7 @@ function run(raw: string, navigate: NavigateFunction): Line[] | null {
         '  ls            lista los logs del blog',
         '  open <n>      abre el log número n',
         '  github        abre el perfil de GitHub',
+        '  linkedin      abre el perfil de LinkedIn',
         '  tags          lista los tags',
         '  date          fecha del sistema',
         '  clear         limpia la pantalla',
@@ -48,6 +49,9 @@ function run(raw: string, navigate: NavigateFunction): Line[] | null {
     case 'github':
       window.open(GITHUB, '_blank', 'noopener')
       return [{ t: 'ok', v: `abriendo ${GITHUB}` }]
+    case 'linkedin':
+      window.open(LINKEDIN, '_blank', 'noopener')
+      return [{ t: 'ok', v: `abriendo ${LINKEDIN}` }]
     case 'tags':
       return [{ t: 'out', v: allTags.map((t) => `#${t}`).join('  ') }]
     case 'date':

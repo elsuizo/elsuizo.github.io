@@ -669,6 +669,11 @@ main {
   .log__arrow { display: none; }
 }
 
+/* en teléfonos no entran todos los links: /shell está en la misma portada */
+@media (max-width: 420px) {
+  .hud__optional { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
